@@ -3,9 +3,15 @@
     "digest_slot": 1995566,
     "duplicates": 0,
     "initialized": true,
-    "last_id": 891,
-    "pending": [],
+    "last_id": 892,
+    "pending": [
+      {
+        "id": 892,
+        "previous_id": 891
+      }
+    ],
     "recent": {
+      "1a5daffd26cd1c22eeb322eb251641755f2e55188f8e4ffc49594089f3a6c9ab": 1796009931.0,
       "54d2f69613724a3b5d9174eb6fddb89b35fa96eb07d7f324b94d4343313eac91": 1796008836.0,
       "9f2da6692dc65528496855df046f76b4d6c5a7ab74720e7b7e1e18c0ee8159d5": 1796009408.0,
       "eb003927abfc903abb2f4dc03ca654a8c22612c4de21285962344b72e8a2f4e5": 1796008870.0,
