@@ -70,8 +70,17 @@
     "digest_slot": 1995669,
     "duplicates": 0,
     "initialized": true,
-    "last_id": 9529,
-    "pending": [],
+    "last_id": 9531,
+    "pending": [
+      {
+        "id": 9530,
+        "previous_id": 9529
+      },
+      {
+        "id": 9531,
+        "previous_id": 9530
+      }
+    ],
     "recent": {
       "99eb8ea208b53562825977d99dc24c080a154b46679873b26e50855e962423bd": 1796101135.0
     },
