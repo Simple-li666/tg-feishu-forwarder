@@ -61,9 +61,20 @@
     "digest_slot": 1995874,
     "duplicates": 0,
     "initialized": true,
-    "last_id": 9470,
-    "pending": [],
-    "recent": {},
+    "last_id": 9732,
+    "pending": [
+      {
+        "id": 9731,
+        "previous_id": 9470
+      },
+      {
+        "id": 9732,
+        "previous_id": 9731
+      }
+    ],
+    "recent": {
+      "dfc5f39cdbb513162ac950ea37435157e2640e24ae36d352d64fbff6c6f59aa6": 1796287028.0
+    },
     "title": "kk-moyulaodong"
   },
   "-4992094295": {
