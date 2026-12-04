@@ -52,9 +52,16 @@
     "digest_slot": 1995974,
     "duplicates": 0,
     "initialized": true,
-    "last_id": 9752,
-    "pending": [],
-    "recent": {},
+    "last_id": 9760,
+    "pending": [
+      {
+        "id": 9760,
+        "previous_id": 9752
+      }
+    ],
+    "recent": {
+      "d3c4ef54cc3d55e980398dbd32baa7bc8093ff2ee5ed1fe5921a28421d08eaf2": 1796376671.0
+    },
     "title": "IPIDEA-代理-xinghuokj"
   },
   "-4980006452": {
