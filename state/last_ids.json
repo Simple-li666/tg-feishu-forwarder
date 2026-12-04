@@ -3,8 +3,21 @@
     "digest_slot": 1995974,
     "duplicates": 0,
     "initialized": true,
-    "last_id": 915,
-    "pending": [],
+    "last_id": 918,
+    "pending": [
+      {
+        "id": 916,
+        "previous_id": 915
+      },
+      {
+        "id": 917,
+        "previous_id": 916
+      },
+      {
+        "id": 918,
+        "previous_id": 917
+      }
+    ],
     "recent": {},
     "title": "新加坡接码"
   },
