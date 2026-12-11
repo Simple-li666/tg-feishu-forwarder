@@ -25,8 +25,13 @@
     "digest_slot": 1996639,
     "duplicates": 0,
     "initialized": true,
-    "last_id": 10062,
-    "pending": [],
+    "last_id": 10064,
+    "pending": [
+      {
+        "id": 10064,
+        "previous_id": 10062
+      }
+    ],
     "recent": {
       "6044c4d7984a11b23e5da07c7d84920221fa2e26b409c8d9a6ca3376da3c8154": 1796975063.0
     },
@@ -121,10 +126,11 @@
     "digest_slot": 1996639,
     "duplicates": 0,
     "initialized": true,
-    "last_id": 10061,
+    "last_id": 10063,
     "pending": [],
     "recent": {
       "089ed7c590031e4fb0c4dc2af71a79dfbdaeda7d62ca4afe95b406d862c91e24": 1796974889.0,
+      "50cf8fd02e0c1c65f6754ed16f187f36d6f3cadebd3a44f091be450448021e9f": 1796975197.0,
       "c4e74640fe9ffbaef0ec62c93b138ba23b5e2db75e2eb0fe14b4e3bf74ca88af": 1796974901.0
     },
     "title": "am-阿里云国际站"
