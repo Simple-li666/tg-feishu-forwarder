@@ -45,8 +45,13 @@
     "digest_slot": 1997112,
     "duplicates": 0,
     "initialized": true,
-    "last_id": 8863,
-    "pending": [],
+    "last_id": 10215,
+    "pending": [
+      {
+        "id": 10215,
+        "previous_id": 8863
+      }
+    ],
     "recent": {},
     "title": "gcp-qianyijihua,tx-jysx888-迁移计划"
   },
