@@ -1,13 +1,26 @@
 {
   "-1003200439556": {
     "digest_slot": 1997101,
-    "duplicates": 0,
+    "duplicates": 1,
     "initialized": true,
-    "last_id": 1027,
-    "pending": [],
+    "last_id": 1031,
+    "pending": [
+      {
+        "id": 1028,
+        "previous_id": 1027
+      },
+      {
+        "id": 1029,
+        "previous_id": 1028
+      },
+      {
+        "id": 1030,
+        "previous_id": 1029
+      }
+    ],
     "recent": {
+      "68feb3842cdc22bb8facd3a38b2f1b6c0d9352333b907bb98fc7ecfe76cd9694": 1797391084.0,
       "951c6d8c3fb090d01c73c74197eb92c3f111b48168cd9287a4a7d4c28344dcc4": 1797389986.0,
-      "9ea7f9edb6f681098d79eec683cb8a3b455e0ecd802366bae8b54f7aff29d688": 1797389159.0,
       "a1381a272f4acc0a826d5913c0187528d7ddea6333d4c8f9947739d62e5ec88f": 1797389983.0,
       "bb9501ff15520469e5a1c53b2a367fc260cce6aa9db3b8fa3063d533acfbdbb7": 1797389989.0
     },
