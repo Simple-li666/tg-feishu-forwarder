@@ -12,9 +12,21 @@
     "digest_slot": 1997115,
     "duplicates": 0,
     "initialized": true,
-    "last_id": 825,
-    "pending": [],
-    "recent": {},
+    "last_id": 827,
+    "pending": [
+      {
+        "id": 826,
+        "previous_id": 825
+      },
+      {
+        "id": 827,
+        "previous_id": 826
+      }
+    ],
+    "recent": {
+      "6b75810a7472f0c7e235a34c4e1c97096e31fab05d1f2dc62ee1d4b3126e5dd3": 1797403542.0,
+      "797f23327d2f95c90b2fa3046124d298cc6947142d6bd7ea1716a92b00359dad": 1797403578.0
+    },
     "title": "国际阿里企业对接"
   },
   "-1003942200980": {
