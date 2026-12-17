@@ -43,8 +43,25 @@
     "digest_slot": 1997193,
     "duplicates": 0,
     "initialized": true,
-    "last_id": 10216,
-    "pending": [],
+    "last_id": 10238,
+    "pending": [
+      {
+        "id": 10235,
+        "previous_id": 10216
+      },
+      {
+        "id": 10236,
+        "previous_id": 10235
+      },
+      {
+        "id": 10237,
+        "previous_id": 10236
+      },
+      {
+        "id": 10238,
+        "previous_id": 10237
+      }
+    ],
     "recent": {},
     "title": "gcp-qianyijihua,tx-jysx888-迁移计划"
   },
@@ -119,9 +136,11 @@
     "digest_slot": 1997193,
     "duplicates": 0,
     "initialized": true,
-    "last_id": 10178,
+    "last_id": 10240,
     "pending": [],
-    "recent": {},
+    "recent": {
+      "60166bfb8d4fd8c7efa2e337113e606258ec53b1b0502e2c6fa02c4b1a3cc879": 1797473826.0
+    },
     "title": "am-阿里云国际站"
   },
   "-5239041587": {
