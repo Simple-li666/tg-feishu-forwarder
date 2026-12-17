@@ -25,8 +25,13 @@
     "digest_slot": 1997217,
     "duplicates": 0,
     "initialized": true,
-    "last_id": 10214,
-    "pending": [],
+    "last_id": 10264,
+    "pending": [
+      {
+        "id": 10264,
+        "previous_id": 10214
+      }
+    ],
     "recent": {},
     "title": "GCP账号"
   },
@@ -52,8 +57,13 @@
     "digest_slot": 1997217,
     "duplicates": 0,
     "initialized": true,
-    "last_id": 10143,
-    "pending": [],
+    "last_id": 10262,
+    "pending": [
+      {
+        "id": 10262,
+        "previous_id": 10143
+      }
+    ],
     "recent": {},
     "title": "IPIDEA-代理-xinghuokj"
   },
@@ -61,8 +71,13 @@
     "digest_slot": 1997217,
     "duplicates": 0,
     "initialized": true,
-    "last_id": 9840,
-    "pending": [],
+    "last_id": 10263,
+    "pending": [
+      {
+        "id": 10263,
+        "previous_id": 9840
+      }
+    ],
     "recent": {},
     "title": "kk-moyulaodong"
   },
@@ -70,8 +85,13 @@
     "digest_slot": 1997217,
     "duplicates": 0,
     "initialized": true,
-    "last_id": 10145,
-    "pending": [],
+    "last_id": 10261,
+    "pending": [
+      {
+        "id": 10261,
+        "previous_id": 10145
+      }
+    ],
     "recent": {},
     "title": "恐龙ip代理-lumi"
   },
