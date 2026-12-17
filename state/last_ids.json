@@ -121,9 +121,15 @@
     "digest_slot": 1997196,
     "duplicates": 0,
     "initialized": true,
-    "last_id": 10247,
-    "pending": [],
+    "last_id": 10250,
+    "pending": [
+      {
+        "id": 10250,
+        "previous_id": 10249
+      }
+    ],
     "recent": {
+      "06e712486c3cf1981a323cbe819abc16936e4224b47e298bfdd1716c5722f181": 1797476553.0,
       "20af9411520cbfc0da6eec388c9dbdd05915a17f3cbb7c03ef81ed023fd68cbc": 1797475297.0
     },
     "title": "am-阿里云国际站"
