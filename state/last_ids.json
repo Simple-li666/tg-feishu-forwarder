@@ -3,9 +3,21 @@
     "digest_slot": 1997294,
     "duplicates": 0,
     "initialized": true,
-    "last_id": 1032,
-    "pending": [],
-    "recent": {},
+    "last_id": 1034,
+    "pending": [
+      {
+        "id": 1033,
+        "previous_id": 1032
+      },
+      {
+        "id": 1034,
+        "previous_id": 1033
+      }
+    ],
+    "recent": {
+      "1d874f9517dade201fade6ac7fbb8fb458f131fa46d58ea7709a6cfcedfe8b0a": 1797564885.0,
+      "478dfcac53895053102ad5eb0ce106f32e2a5e4ffab7cd1dd0b2f088aef936a2": 1797564927.0
+    },
     "title": "新加坡接码"
   },
   "-1003826273923": {
