@@ -45,9 +45,7 @@
     "initialized": true,
     "last_id": 10346,
     "pending": [],
-    "recent": {
-      "602f4890effecdabba0e8fde306395edfa9e7385743c724129d82fe6b85d1afb": 1797836743.0
-    },
+    "recent": {},
     "title": "gcp-qianyijihua,tx-jysx888-迁移计划"
   },
   "-4978571973": {
@@ -72,8 +70,13 @@
     "digest_slot": 1997598,
     "duplicates": 0,
     "initialized": true,
-    "last_id": 10261,
-    "pending": [],
+    "last_id": 10348,
+    "pending": [
+      {
+        "id": 10348,
+        "previous_id": 10347
+      }
+    ],
     "recent": {},
     "title": "恐龙ip代理-lumi"
   },
