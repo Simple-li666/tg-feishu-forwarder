@@ -25,8 +25,13 @@
     "digest_slot": 1997603,
     "duplicates": 0,
     "initialized": true,
-    "last_id": 10264,
-    "pending": [],
+    "last_id": 10354,
+    "pending": [
+      {
+        "id": 10354,
+        "previous_id": 10264
+      }
+    ],
     "recent": {},
     "title": "GCP账号"
   },
@@ -43,8 +48,13 @@
     "digest_slot": 1997603,
     "duplicates": 0,
     "initialized": true,
-    "last_id": 10346,
-    "pending": [],
+    "last_id": 10355,
+    "pending": [
+      {
+        "id": 10355,
+        "previous_id": 10346
+      }
+    ],
     "recent": {},
     "title": "gcp-qianyijihua,tx-jysx888-迁移计划"
   },
