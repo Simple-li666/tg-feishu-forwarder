@@ -25,9 +25,11 @@
     "digest_slot": 1997975,
     "duplicates": 0,
     "initialized": true,
-    "last_id": 10377,
+    "last_id": 10491,
     "pending": [],
-    "recent": {},
+    "recent": {
+      "48f43cddd7ad25e5dffe08a9518bc25845d1be5abc29ad8a8e3a4ae71c4c8139": 1798178119.0
+    },
     "title": "GCP账号"
   },
   "-4801618073": {
