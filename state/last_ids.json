@@ -70,9 +70,11 @@
     "digest_slot": 1998274,
     "duplicates": 0,
     "initialized": true,
-    "last_id": 10520,
+    "last_id": 10521,
     "pending": [],
-    "recent": {},
+    "recent": {
+      "54229793f809c11713ac50d295bbe780c2b415bf1c293619ece17c8b791be511": 1798447030.0
+    },
     "title": "恐龙ip代理-lumi"
   },
   "-5006921990": {
