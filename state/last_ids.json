@@ -12,9 +12,20 @@
     "digest_slot": 1998435,
     "duplicates": 0,
     "initialized": true,
-    "last_id": 842,
-    "pending": [],
-    "recent": {},
+    "last_id": 844,
+    "pending": [
+      {
+        "id": 843,
+        "previous_id": 842
+      },
+      {
+        "id": 844,
+        "previous_id": 843
+      }
+    ],
+    "recent": {
+      "7e2e777b678bdea57db3b8ac8fe95fa583cfdcd9bbca008d4ff7c87ebca45dca": 1798592089.0
+    },
     "title": "国际阿里企业对接"
   },
   "-1003942200980": {
