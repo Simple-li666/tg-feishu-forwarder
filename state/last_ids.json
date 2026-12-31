@@ -128,8 +128,13 @@
     "digest_slot": 1998541,
     "duplicates": 0,
     "initialized": true,
-    "last_id": 10501,
-    "pending": [],
+    "last_id": 10591,
+    "pending": [
+      {
+        "id": 10591,
+        "previous_id": 10501
+      }
+    ],
     "recent": {},
     "title": "阿里云国际-星期七"
   },
